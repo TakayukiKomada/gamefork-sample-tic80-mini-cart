@@ -1,0 +1,7 @@
+{
+  "manifest_version": 1,
+  "entry": "cart.tic",
+  "format": "tic80",
+  "readme": "README.md",
+  "license_file": "LICENSE"
+}
